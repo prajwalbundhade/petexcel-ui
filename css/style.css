@@ -462,7 +462,7 @@ button{font:inherit}
   .founder-role{font-size:clamp(12px,1.8vh,13.5px);margin:0}
   .founder-portrait h3{font-size:clamp(22px,min(6.4vw,3.5vh),34px);line-height:1.04;margin:0 0 4px}
   .founder-portrait img,.founder-portrait-dark img{position:static;transform:none;width:auto;max-width:90%;height:clamp(94px,16vh,195px);object-fit:contain;object-position:center bottom;margin:0 auto}
-  .founder-bio{padding:clamp(10px,1.6vh,18px) 14px;font-size:clamp(11px,min(3.1vw,1.7vh),13.8px);line-height:1.38;gap:clamp(4px,0.8vh,9px)}
+  .founder-bio{padding:clamp(10px,1.6vh,18px) 14px;font-size:clamp(11px,min(3.1vw,1.7vh),13.8px);line-height:1.38;gap:clamp(4px,0.8vh,9px);overflow-y:auto}
   .founder-jahanvi .founder-bio{grid-row:2}
   .team-section{padding:clamp(14px,2.2vh,22px) 0;justify-content:center;gap:clamp(10px,1.8vh,16px)}
   .team-section .section-heading{padding:0 16px;margin-bottom:0}
@@ -505,7 +505,7 @@ button{font:inherit}
   .alliance .section-heading{margin-bottom:0}
   .alliance .section-heading h2{font-size:clamp(24px,min(6.8vw,3.8vh),36px);margin-bottom:6px}
   .alliance .section-heading p:not(.eyebrow){font-size:clamp(11.5px,min(3.2vw,1.7vh),13px);line-height:1.36}
-  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:min(100%,35vh);gap:8px}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:min(100%,38vh);gap:8px}
   .video-card{border-width:1.5px;border-radius:12px;max-height:none}
   .community{padding:clamp(10px,1.6vh,20px) 14px;justify-content:center;gap:clamp(8px,1.2vh,14px)}
   .community .section-heading{margin-bottom:0}
@@ -517,7 +517,6 @@ button{font:inherit}
   .community-logo img{width:min(115px,30vw,15vh)}
   .community-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
   .community-stat{flex-direction:column;align-items:flex-start;gap:2px;padding:clamp(7px,1.1vh,11px) 10px}
-  .community-stat:last-child{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:center;gap:10px}
   .community-stat-value{font-size:clamp(16px,min(4.6vw,2.5vh),22px)}
   .community-stat-label{font-size:clamp(10.8px,min(2.9vw,1.55vh),12.5px);line-height:1.25}
   .community-benefits{gap:clamp(4px,0.7vh,8px);padding:0 2px}
@@ -539,9 +538,7 @@ button{font:inherit}
   .resources-top h2{font-size:clamp(28px,min(9vw,5vh),48px);margin-bottom:0}
   .resources-lead{font-size:clamp(12.5px,min(3.6vw,1.85vh),14.5px);line-height:1.42;margin-bottom:0}
   .social-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:340px}
-  .social-links a,.social-links a:nth-child(4){grid-column:auto}
-  .social-links a:last-child{grid-column:1/-1;width:calc((100% - 10px)/2);justify-self:center}
-  .social-links a{height:clamp(84px,15.5vh,130px);border-radius:14px;gap:6px}
+  .social-links a{height:clamp(92px,16.5vh,144px);border-radius:14px;gap:6px}
   .social-links a img,.social-links a svg{width:clamp(32px,min(8.5vw,4.8vh),46px);height:clamp(32px,min(8.5vw,4.8vh),46px)}
   .social-links a span{font-size:13.5px}
   .site-footer{padding:26px 16px 16px}
